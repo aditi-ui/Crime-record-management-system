@@ -87,4 +87,4 @@ Have ideas to make this project even better?
 4. **Push** to the branch (`git push origin feature/AmazingFeature`).
 5. Open a **Pull Request**!
 
-Developed with 💻 and ☕ by [AnshSukhija](https://www.google.com/search?q=https://github.com/AnshSukhija).
+Developed with 💻 and ☕ by Aditi Sukhija.
